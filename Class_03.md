@@ -33,3 +33,9 @@ A VLAN shares similar characteristics to a LAN, but a VLAN allows different comp
 - The switch then allows data which needs to be sent between various ports having the same VLAN.
 - Since almost all networks are larger than a single switch, there should be a way to send traffic between two switches.
 - One simple and easy way to do this is to assign a port on each network switch with a VLAN and run a cable between them.
+
+
+
+## Things I want to know more about
+
+- To be Done
