@@ -1,13 +1,14 @@
-# First Week
+# Class 01
 
-## Class 01
 ***
-### <u>**Topics Learned**</u>
+
+## <u>**Topics Learned**</u>
 
 - OSI Model
 - TCP/IP Model
 
-### **Understanding Network Data Delivery: Layers 2 and 3 of the OSI Model** [Link](https://www.comptia.org/blog/layers-2-and-3-osi-model)
+## **Understanding Network Data Delivery: Layers 2 and 3 of the OSI Model** [Link](https://www.comptia.org/blog/layers-2-and-3-osi-model)
+
 <br>
 
 The OSI Model is divided in 7 layers of abstraction, each layer with different responsabilities.<br>
@@ -15,7 +16,8 @@ The OSI Model is divided in 7 layers of abstraction, each layer with different r
 <u>Second Layer: Data Link Layer </u> - encapsulate the packets in frames, use MAC address on the header of the frame.<br>
 <u>Third Layer: Network Layer </u> - Encapsulates the packet with the IP addresses relevant to the communication.
 
-### **What Is Wireshark and How Is It Used?** [Link](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
+## **What Is Wireshark and How Is It Used?** [Link](https://www.comptia.org/content/articles/what-is-wireshark-and-how-to-use-it)
+
 <br>
 
 Wireshark is a tool to analyse traffic in networks. Can analyse different packets as whole, from the physical layer to the application layer.
