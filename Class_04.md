@@ -12,12 +12,17 @@ A network can be design in diferent forms, each form have their advantages and d
 - Hybrid Topology Combines two or more of the standard topologies. This can be a good solution to create quickly link together different existing networks into a unified system. Don’t confuse the term “hybrid network topology” with “hybrid system” – a term that is applied to the combination of onsite and cloud resources.
 
 # Routing
-
-# Dynamic Routing
+Every router in a network have routes to send the packets, this routes can be for adjacent networks or for distant networks. Exists protocols and mechanisms to allow the routers to learn this routes. Some of the commons ones are
+- OSPF
+- RIP
+- BGP
+This type of protocols are called Dynamic Routing and can be divided in two types of protocols:
+-Distance Vector
+-Link State Routing
 
 
 # Network Switching 
-
+A switch have a important role in LAN networks, in today networks the switch can deliver PoE to APs or other devices, can have ARP guard to avoid the floading of fake MAC address to the ARP Table and other features.
 
 # Things I want to know more about
 
