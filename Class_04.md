@@ -22,7 +22,7 @@ This type of protocols are called Dynamic Routing and can be divided in two type
 
 
 # Network Switching 
-A switch have a important role in LAN networks, in today networks the switch can deliver PoE to APs or other devices, can have ARP guard to avoid the floading of fake MAC address to the ARP Table and other features.
+A switch have a important role in LAN networks, in today networks the switch can deliver PoE to APs or other devices, can have ARP guard to avoid the floading of fake MAC address to the ARP Table and other features importants to deliver a good networks in LANs environments
 
 # Things I want to know more about
 
