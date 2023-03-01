@@ -19,6 +19,14 @@ Some of the features of NGINX include:
 NGINX is widely used by companies and organizations of all sizes, including Airbnb, Netflix, Dropbox, and WordPress.com, among others. It is available for multiple platforms, including Linux, BSD, Solaris, macOS, and Windows, and can be downloaded for free from the NGINX website.
 
 
+## Client Server Architecture
+
+Client-server architecture is a model in which a client program requests resources or services from a server program over a network. The client-server architecture is a distributed computing model that separates the computational tasks of a system into two main parts: the client and the server.
+
+In this model, the client program initiates a request for information or services, which is then fulfilled by the server program. The server program provides the requested resources or services to the client program, which can then use them as needed.
+
+The client-server architecture is commonly used in computer networks, where it is used to manage resources and provide services such as file sharing, email, web browsing, and more. This architecture provides a scalable and flexible way to distribute processing tasks across a network, making it an essential part of modern computing systems.
+
 ## Things I want to know more about
 
 - Know better the options of nginx for reverse proxying?
